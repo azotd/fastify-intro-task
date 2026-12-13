@@ -1,0 +1,10 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    title= user.username
+  body
+    h1= user.username
+    p ID: #{user.id}
+    p Email: #{user.email}
+    a(href="/users") Назад к списку пользователей

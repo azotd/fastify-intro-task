@@ -1,0 +1,18 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    title Пользователи
+  body
+    h1 Список пользователей
+    table
+      thead
+        tr
+          th Имя пользователя
+          th Email
+      tbody
+        each user in users
+          tr
+            td
+              a(href=`/users/${user.id}`)= user.username
+            td= user.email
